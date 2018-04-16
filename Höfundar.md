@@ -5,5 +5,4 @@ Sigurður Aron Bl og Viðar the pokemon master
 við ætlum að nota samantic css safnið fyrir útlit á vef
 gögnin verða tekinn inn með json file
 við ákveðum að skifta jafnt á milli okkar viðar ætlar að gera og finna uplýsingar um pokemon 
-ég ætla að setja up css með samantic og routing/templating
 Nú er kominn 16. maí og verkefnið gengur vel við höldum áfram að finna upplysingar og erum einnig að nýta vel síður sem að geta hjálpað við verkefnið eins og sementic UI sem dæmi.
