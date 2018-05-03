@@ -1,5 +1,5 @@
 
-Sigurður Aron Bl og Viðar the pokemon master 
+Sigurður Aron Bl og Viðar Marel
 þetta lokaverkefni er um pokemon franchiseið sem að við sigurður ákváðum að taka til sem lokaverkefni
 þessi vefur á að vera um the pokemon serían og tökum t.d. leikina og leitum að upplýsingum fyrir þá ásamt myndum og þáttaseríunni
 við ætlum að nota samantic css safnið fyrir útlit á vef
